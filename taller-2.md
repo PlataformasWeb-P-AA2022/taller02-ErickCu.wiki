@@ -7,6 +7,7 @@
 _Existen tres modelos principales de informática en la nube. Cada modelo representa una parte distinta de la pila de informática en la nube._
 
 *  **IaaS:** La infraestructura como servicio, a veces abreviada como IaaS, abarca los componentes básicos de la TI en la nube. Por lo general, brinda acceso a funciones de red, computadoras (software virtual o dedicado) y espacios de almacenamiento de datos. (AWS, s.f.)
+
 ![](https://www.servicom.cloud/images/img/cloudiaas.png)
 
 * **PaaS:** La plataforma como servicio elimina la necesidad de que las empresas administren la infraestructura subyacente (generalmente hardware y sistemas operativos), lo que le permite concentrarse en implementar y administrar aplicaciones.
