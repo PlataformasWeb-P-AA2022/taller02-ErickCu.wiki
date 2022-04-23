@@ -4,6 +4,9 @@
 > ![](https://d1.awsstatic.com/what-is-aws/AWS-Types-of-Cloud-Computing_Infrastructure-as-a-Service.c2e061a42b68ec6d969880fb8768bcb8e5cc2e69.png)
 
 ## Amazon
+
+![](https://www.arelion.com/dam/jcr:14aeb80a-b12c-4eff-8842-7b8b7b627aec/AWS.png)
+
 _Existen tres modelos principales de informática en la nube. Cada modelo representa una parte distinta de la pila de informática en la nube._
 
 *  **IaaS:** La infraestructura como servicio, a veces abreviada como IaaS, abarca los componentes básicos de la TI en la nube. Por lo general, brinda acceso a funciones de red, computadoras (software virtual o dedicado) y espacios de almacenamiento de datos. (AWS, s.f.)
