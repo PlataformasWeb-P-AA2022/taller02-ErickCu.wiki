@@ -11,15 +11,14 @@ _Existen tres modelos principales de informática en la nube. Cada modelo repres
 
 *  **IaaS:** La infraestructura como servicio, a veces abreviada como IaaS, abarca los componentes básicos de la TI en la nube. Por lo general, brinda acceso a funciones de red, computadoras (software virtual o dedicado) y espacios de almacenamiento de datos. (AWS, s.f.)
 
-![](https://www.servicom.cloud/images/img/cloudiaas.png)
 
 * **PaaS:** La plataforma como servicio elimina la necesidad de que las empresas administren la infraestructura subyacente (generalmente hardware y sistemas operativos), lo que le permite concentrarse en implementar y administrar aplicaciones.
 
-![](https://www.teamnet.com.mx/hubfs/PaaS.png)
+
 
 * **SaaS:** El software como servicio le proporciona un producto completo que ejecuta y gestiona el proveedor de servicios. En su mayor parte, quienes hablan de software como servicio en realidad se refieren a aplicaciones de usuario final.
 
-![](https://www.inbest.cloud/hs-fs/hubfs/iNBest.Cloud-TemplateAlthea/Im%C3%A1genes/Blog/Art%C3%ADculosBlog/SAAS-Cloud%20Computing(1).png?width=590&name=SAAS-Cloud%20Computing(1).png)
+
 ### Conclusión sobre AWS
 
 > _Amazon o AWS tiene un conjunto de modelos de implementación para los servicios respectivos, uno es la nube, el otro es una nube híbrida y una nube privada (Amazon, s.f.)_
