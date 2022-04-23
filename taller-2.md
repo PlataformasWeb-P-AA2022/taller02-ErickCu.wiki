@@ -41,10 +41,9 @@ _Los productos de Red Hat Cloud Infrastructure incluyen: Red Hat OpenStack Platf
 
 > _Algunas de las características y ventajas que ofrecen este servicio son la compatibilidad con las cargas de trabajo propias de la nube, elección de un modelo de implementación, herramientas para desarrolladores, el Edge computing con red OpenShift, mayor seguridad de las aplicaciones y la gestión de varios clústeres._
 
-## Referencias
+## *Referencias*
+* Amazon. (s.f.). Amazon. Obtenido de Amazon: [Amazon](https://aws.amazon.com/es/what-is-cloud-computing/)
 
-* Amazon. (s.f.). Amazon. Obtenido de Amazon: [amazon](https://aws.amazon.com/es/what-is-cloud-computing/)
+* AWS. (s.f.). amazon. Obtenido de amazon: [AWS](https://aws.amazon.com/es/types-of-cloud-computing/)
 
-* AWS. (s.f.). amazon. Obtenido de amazon: [aws](https://aws.amazon.com/es/types-of-cloud-computing/)
-
-* Red Hat. (22 de Julio de 2021). Red Hat. Obtenido de Red Hat: [red hat](https://www.redhat.com/es/technologies/cloud-computing/openshift)
+* Red Hat. (22 de Julio de 2021). Red Hat. Obtenido de Red Hat: [Red Hat](https://www.redhat.com/es/technologies/cloud-computing/openshift)
